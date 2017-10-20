@@ -26,9 +26,7 @@
 # OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 config("rapidjson_config") {
-  include_dirs = [
-    ".",
-  ]
+  include_dirs = [ "." ]
 
   # rapidjson needs these defines to support C++11 features. These features
   # are intentionally not autodetected by rapidjson.
