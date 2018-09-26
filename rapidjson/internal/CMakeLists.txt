@@ -1,0 +1,14 @@
+rapidjson_export_hdrs(
+  biginteger
+  diyfp
+  dtoa
+  ieee754
+  itoa
+  meta
+  pow10
+  regex
+  stack
+  strfunc
+  strtod
+  swap
+)
