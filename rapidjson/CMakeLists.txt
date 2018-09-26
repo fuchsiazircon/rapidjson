@@ -1,0 +1,24 @@
+rapidjson_export_hdrs(
+  allocators
+  document
+  encodedstream
+  encodings
+  filereadstream
+  filewritestream
+  fwd
+  istreamwrapper
+  memorybuffer
+  memorystream
+  ostreamwrapper
+  pointer
+  prettywriter
+  rapidjson
+  reader
+  schema
+  stream
+  stringbuffer
+  writer
+)
+
+add_subdirectory(error)
+add_subdirectory(internal)
