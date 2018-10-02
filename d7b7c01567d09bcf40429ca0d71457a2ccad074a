@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "99930bb9_21b67a97",
+        "filename": "rapidjson/BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2018-10-02T21:14:42Z",
+      "side": 1,
+      "message": "I think you need to include an explanation of why this copy needs to happen or else somebody else is going to undo your work. My suggestion is to create a Jira issue that explains the situation carefully and then link to that issue here.",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 5,
+        "endChar": 18
+      },
+      "revId": "d7b7c01567d09bcf40429ca0d71457a2ccad074a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
