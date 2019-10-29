@@ -211,9 +211,14 @@ inline char* u64toa(uint64_t value, char* buffer) {
             *buffer++ = cDigitsLut[d3 + 1];
         if (value >= kTen9)
             *buffer++ = cDigitsLut[d4];
+<<<<<<< HEAD   (32d07c Move rapidjson/ under include/ to match upstream)
         if (value >= kTen8)
             *buffer++ = cDigitsLut[d4 + 1];
 
+=======
+
+        *buffer++ = cDigitsLut[d4 + 1];
+>>>>>>> BRANCH (d87b69 Change all GenericMemberIterator from struct to class)
         *buffer++ = cDigitsLut[d5];
         *buffer++ = cDigitsLut[d5 + 1];
         *buffer++ = cDigitsLut[d6];
