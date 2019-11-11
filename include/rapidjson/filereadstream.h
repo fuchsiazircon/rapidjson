@@ -59,7 +59,11 @@ public:
 
     // For encoding detection only.
     const Ch* Peek4() const {
+<<<<<<< HEAD   (32d07c Move rapidjson/ under include/ to match upstream)
         return (current_ + 4 <= bufferLast_) ? current_ : 0;
+=======
+        return (current_ + 4 - !eof_ <= bufferLast_) ? current_ : 0;
+>>>>>>> BRANCH (d87b69 Change all GenericMemberIterator from struct to class)
     }
 
 private:
