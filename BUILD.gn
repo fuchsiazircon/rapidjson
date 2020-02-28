@@ -87,4 +87,6 @@ source_set("rapidjson") {
   ]
 
   public_configs = [ ":rapidjson_config" ]
+
+  public_deps = [ "//build/config/sanitizers:suppress-lsan.DO-NOT-USE-THIS" ]
 }
