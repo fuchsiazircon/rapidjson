@@ -88,5 +88,9 @@ source_set("rapidjson") {
 
   public_configs = [ ":rapidjson_config" ]
 
-  public_deps = [ "//build/config/sanitizers:suppress-lsan.DO-NOT-USE-THIS" ]
+  if (!defined(zx) || zx != "/") {
+    public_deps = [ "//build/config/sanitizers:suppress-lsan.DO-NOT-USE-THIS" ]
+  } else {
+    public_deps = [ "$zx/public/gn/config/instrumentation:suppress-lsan.DO-NOT-USE-THIS" ]
+  }
 }
