@@ -40,10 +40,6 @@ config("rapidjson_config") {
     "RAPIDJSON_HAS_CXX11_TYPETRAITS",
     "RAPIDJSON_HAS_CXX11_NOEXCEPT",
   ]
-
-  # TODO(44348): UBSan has found an instance of undefined behavior in this target.
-  # Disable UBSan for this target temporarily until it is migrated into CI/CQ.
-  cflags = [ "-fno-sanitize=undefined" ]
 }
 
 source_set("rapidjson") {
@@ -87,10 +83,4 @@ source_set("rapidjson") {
   ]
 
   public_configs = [ ":rapidjson_config" ]
-
-  if (!defined(zx) || zx != "/") {
-    public_deps = [ "//build/config/sanitizers:suppress-lsan.DO-NOT-USE-THIS" ]
-  } else {
-    public_deps = [ "$zx/public/gn/config/instrumentation:suppress-lsan.DO-NOT-USE-THIS" ]
-  }
 }
