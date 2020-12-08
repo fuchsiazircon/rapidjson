@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e8ab5a0d_cf679cf9",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 25261
+      },
+      "writtenOn": "2020-12-08T18:54:21Z",
+      "side": 1,
+      "message": "Minor nit: Since we\u0027d still need to update the flower after this, I\u0027d probably change this to \"Bug\" and then the upcoming flower roll can use \"Fixed\".",
+      "revId": "8a196205171730de509619820e8717373f38b6d5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
