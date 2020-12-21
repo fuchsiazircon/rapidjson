@@ -16,6 +16,24 @@
       "message": "Hey Leonard, I just enabled lsan as well. There were a bunch of other modules that depended on rapidjson failing due to the ubsan being enabled now. So had to round back after fixing those. PTAL if everything is okay. :)",
       "revId": "06c962c1e2dc31922b37ed6bafda4b6ea5acb817",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7d724b3d_b6d1ed0d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 25261
+      },
+      "writtenOn": "2020-12-21T18:32:47Z",
+      "side": 1,
+      "message": "LGTM. Thanks for also fixing the LSan bugs!",
+      "parentUuid": "68e9cf73_40665561",
+      "revId": "06c962c1e2dc31922b37ed6bafda4b6ea5acb817",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
