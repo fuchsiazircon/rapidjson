@@ -40,6 +40,8 @@ config("rapidjson_config") {
     "RAPIDJSON_HAS_CXX11_TYPETRAITS",
     "RAPIDJSON_HAS_CXX11_NOEXCEPT",
   ]
+
+  cflags = [ "-Wno-ambiguous-reversed-operator" ]
 }
 
 source_set("rapidjson") {
