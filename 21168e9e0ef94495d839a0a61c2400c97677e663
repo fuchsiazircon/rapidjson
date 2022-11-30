@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3eb6fb1d_dd64bce8",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 5275
+      },
+      "writtenOn": "2022-11-30T16:47:21Z",
+      "side": 1,
+      "message": "Is this line still needed?  I would expect it to be covered by the include_base declaration.",
+      "revId": "21168e9e0ef94495d839a0a61c2400c97677e663",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
