@@ -16,6 +16,24 @@
       "message": "Is this line still needed?  I would expect it to be covered by the include_base declaration.",
       "revId": "21168e9e0ef94495d839a0a61c2400c97677e663",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "30e26ed6_8d1c660a",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 46390
+      },
+      "writtenOn": "2022-12-01T01:18:20Z",
+      "side": 1,
+      "message": "Yeah it\u0027s still needed, `include_base` is not plumbed into the wrapped `source_set` target. https://cs.opensource.google/fuchsia/fuchsia/+/main:build/cpp/sdk_source_set.gni;l\u003d100;drc\u003ddf108f3706bdde9572cfbbabd23302873f58bd36",
+      "parentUuid": "3eb6fb1d_dd64bce8",
+      "revId": "21168e9e0ef94495d839a0a61c2400c97677e663",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
