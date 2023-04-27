@@ -16,6 +16,24 @@
       "message": "Oh, example UBSan log for context.",
       "revId": "e364b0f9a7e084487dec33e24702023651f8ea46",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "99239b14_955a2e07",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 25261
+      },
+      "writtenOn": "2023-04-27T21:52:13Z",
+      "side": 1,
+      "message": "https://logs.chromium.org/logs/turquoise/buildbucket/cr-buildbucket/8782629723949388849/+/u/failures/hermetic:QEMU-fuchsia-pkg:__fuchsia.com_fuzzctl-tests_meta_bin-unittests.cm/attempt_0__fail_/infra_and_test_std_and_klog.txt",
+      "parentUuid": "a47d9d55_c654d3b5",
+      "revId": "e364b0f9a7e084487dec33e24702023651f8ea46",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
