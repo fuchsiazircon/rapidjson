@@ -40,7 +40,10 @@ config("rapidjson_config") {
     "RAPIDJSON_HAS_CXX11_NOEXCEPT",
   ]
 
-  cflags = [ "-Wno-ambiguous-reversed-operator" ]
+  cflags = [
+    "-Wno-ambiguous-reversed-operator",
+    "-fPIC",
+  ]
 }
 
 sdk_source_set("rapidjson") {
@@ -61,6 +64,7 @@ sdk_source_set("rapidjson") {
     "include/rapidjson/internal/biginteger.h",
     "include/rapidjson/internal/diyfp.h",
     "include/rapidjson/internal/dtoa.h",
+    "include/rapidjson/internal/clzll.h",
     "include/rapidjson/internal/ieee754.h",
     "include/rapidjson/internal/itoa.h",
     "include/rapidjson/internal/meta.h",
@@ -83,6 +87,7 @@ sdk_source_set("rapidjson") {
     "include/rapidjson/schema.h",
     "include/rapidjson/stream.h",
     "include/rapidjson/stringbuffer.h",
+    "include/rapidjson/uri.h",
     "include/rapidjson/writer.h",
   ]
 
