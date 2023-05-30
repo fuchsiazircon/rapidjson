@@ -1,6 +1,6 @@
 # rapidjson
 
-This is Fuchsia's copy of [rapidjson](https://github.com/miloyip/rapidjson),
+This is Fuchsia's copy of [rapidjson](https://github.com/Tencent/rapidjson),
 C++ JSON parser and generator library.
 
 The root of this repository contains a copy of the `include` directory of the
@@ -8,7 +8,7 @@ upstream repo. If changing the repository structure, please keep in mind that
 the upstream repo contains third-party elements (outside of `include`) under
 non-standard license that we do not want to pull in.
 
-Version: 3b638e67150783303aebf1fc0789d6c44a026b53
+Version: 973dc9c06dcd3d035ebd039cfb9ea457721ec213
 
 ## rolling forward
 
