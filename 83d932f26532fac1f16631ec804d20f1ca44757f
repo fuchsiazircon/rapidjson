@@ -16,6 +16,23 @@
       "message": "Oh, I just saw the thread. It might size check failure might be from something else and not this.",
       "revId": "83d932f26532fac1f16631ec804d20f1ca44757f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7678025e_9778bf31",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 63159
+      },
+      "writtenOn": "2023-06-02T21:20:37Z",
+      "side": 1,
+      "message": "Please retry CQ for the size check, a size flake has been resolved in CI.",
+      "revId": "83d932f26532fac1f16631ec804d20f1ca44757f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
