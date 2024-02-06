@@ -42,6 +42,9 @@ config("rapidjson_config") {
 
   cflags = [
     "-Wno-ambiguous-reversed-operator",
+    #TODO(fxb/324137521): Remove the Wno-unknown-warning-option after clang roll
+    "-Wno-unknown-warning-option",
+    "-Wno-nan-infinity-disabled",
     "-Wno-option-ignored",
     "-fPIC",
   ]
