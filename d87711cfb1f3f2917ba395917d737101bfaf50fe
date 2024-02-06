@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3250c2ea_70d11f44",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29774
+      },
+      "writtenOn": "2024-02-06T23:55:04Z",
+      "side": 1,
+      "message": "Hi, I\u0027m trying to work around a blocker for the next clang roll, and this seems to be the only code I\u0027m aware of in //third_party that uses std::infinity from C++.\n\nPTAL.",
+      "revId": "d87711cfb1f3f2917ba395917d737101bfaf50fe",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
