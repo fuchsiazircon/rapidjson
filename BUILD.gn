@@ -42,6 +42,7 @@ config("rapidjson_config") {
 
   cflags = [
     "-Wno-ambiguous-reversed-operator",
+    "-Wno-nan-infinity-disabled",
     "-Wno-option-ignored",
     "-fPIC",
   ]
