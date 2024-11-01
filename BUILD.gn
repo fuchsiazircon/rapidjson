@@ -25,10 +25,11 @@
 # (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 # OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-import("//build/cpp/sdk_source_set.gni")
-
 config("rapidjson_config") {
-  include_dirs = [ "include" ]
+  include_dirs = [
+    ".",
+    "include",
+  ]
 
   # rapidjson needs these defines to support C++11 features. These features
   # are intentionally not autodetected by rapidjson.
@@ -47,10 +48,7 @@ config("rapidjson_config") {
   ]
 }
 
-sdk_source_set("rapidjson") {
-  category = "internal"
-  include_base = "include"
-
+source_set("rapidjson") {
   sources = [
     "include/rapidjson/allocators.h",
     "include/rapidjson/cursorstreamwrapper.h",
