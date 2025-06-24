@@ -25,6 +25,7 @@
 # (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 # OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
+# LINT.IfChange
 config("rapidjson_config") {
   include_dirs = [
     ".",
@@ -61,9 +62,9 @@ source_set("rapidjson") {
     "include/rapidjson/filewritestream.h",
     "include/rapidjson/fwd.h",
     "include/rapidjson/internal/biginteger.h",
+    "include/rapidjson/internal/clzll.h",
     "include/rapidjson/internal/diyfp.h",
     "include/rapidjson/internal/dtoa.h",
-    "include/rapidjson/internal/clzll.h",
     "include/rapidjson/internal/ieee754.h",
     "include/rapidjson/internal/itoa.h",
     "include/rapidjson/internal/meta.h",
@@ -92,3 +93,4 @@ source_set("rapidjson") {
 
   public_configs = [ ":rapidjson_config" ]
 }
+# LINT.ThenChange(BUILD.bazel)
